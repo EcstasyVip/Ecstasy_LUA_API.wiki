@@ -16,4 +16,7 @@ Welcome to the Ecstasy.vip LUA API documentation!
 
 # [Data types](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Data-types)
 
+# [Lua menu items](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Lua-Menu)
+
 # [Config](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Config-structure)
+
