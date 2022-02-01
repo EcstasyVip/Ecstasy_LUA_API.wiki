@@ -1,6 +1,6 @@
 `get_screen_size()` returns a vec2
 
-`client_cmd_unrestricted(string)`
+`execute_console_cmd(string)`
 
 `get_view_angles()` returns a vec3
 
