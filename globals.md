@@ -1,13 +1,16 @@
-`globals.get_realtime()`
+`get_realtime()`
 
-`globals.get_framecount()`
+`get_framecount()`
 
-`globals.get_curtime()`
+`get_curtime()`
 
-`globals.get_frametime()`
+`get_frametime()`
 
-`globals.get_tickcount()`
+`get_tickcount()`
 
-`globals.get_interval_per_tick()`
+`get_interval_per_tick()`
 
-`globals.get_latency()` (this is FLOW_OUTGOING)
+`get_latency()` (this is FLOW_OUTGOING)
+
+Usage:
+ `globals.get_realtime()`
