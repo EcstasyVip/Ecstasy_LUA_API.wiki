@@ -1,4 +1,4 @@
-Welcome to the Ecstasy_LUA_API wiki!
+Welcome to the Ecstasy.vip LUA API documentation!
 
 # Interfaces:
 
