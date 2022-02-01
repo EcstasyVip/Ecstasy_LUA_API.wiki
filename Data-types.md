@@ -13,7 +13,7 @@ Possibe Values:
 
 # color
 Type: color structure
-* `.new{int r, int g, int b, int a}`
+* `.new(int r, int g, int b, int a)`
 
 Getters
 
@@ -107,6 +107,17 @@ Functions
 * `:team()` returns int
 * `:is_player()` returns bool
 
+# hitbox
+
+Type: hitbox id enumeration
+
+
+Possibe Values:
+* `head`
+* ``
+* ``
+* ``
+* ``
 
 
 
