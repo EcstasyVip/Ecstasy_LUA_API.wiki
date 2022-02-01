@@ -5,3 +5,5 @@ Welcome to the Ecstasy_LUA_API wiki!
 [[>] Globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
 
 [[>] Engine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
+
+[[>] Render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
