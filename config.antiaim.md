@@ -65,5 +65,29 @@ Useage example:
 
 `setAntiAimManualForward(bool bEnabled)`
 
+## Misc & Fakelag
 
+`setFakeLagMaster(bool bState)`
+
+`getFakeLagMaster()` returns bool
+
+`setFakeLagStandbyChoke(bool bState)`
+
+`getFakeLagStandbyChoke()` returns bool
+
+`setFakeLagChoke(int max)`
+
+`getFakeLagChoke()` returns bool
+
+`setFakeLagJitter(int jitter)`
+
+`getFakeLagJitter()` returns int
+
+`setAntiAimFakeduck(bool bEnabled)`
+
+`void setAntiAimSlowWalk(bool bEnabled)`
+
+`setSlowWalkSpeed(int speed)`
+
+`getSlowWalkSpeed()` returns int
 
