@@ -15,3 +15,5 @@ Welcome to the Ecstasy.vip LUA API documentation!
 # [Callbacks](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Callbacks)
 
 # [Data types](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Data-types)
+
+# [Config](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Config-structure)
