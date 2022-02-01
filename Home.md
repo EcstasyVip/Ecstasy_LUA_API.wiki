@@ -1,3 +1,5 @@
 Welcome to the Ecstasy_LUA_API wiki!
 
+[[>]  Callbacks](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Callbacks)
+
 
