@@ -41,13 +41,13 @@ Fields
 
 Functions
 
-* `:length()`
-* `:length2d()`
-* `:length_sqr()`
+* `:length()` returns float
+* `:length2d()` returns float
+* `:length_sqr()` returns float
 * `:clamp()`
 * `:normalize()`
-* `:distance(vec3 otherVec)`
-* `:to_angle()`
+* `:distance(vec3 otherVec)` returns float
+* `:to_angle()` returns vec3
 
 # vec2
 Type: 2 point vector structure 
@@ -60,7 +60,7 @@ Fields
 
 Functions
 
-* `:length()`
+* `:length()` returns float
 
 # usercmd
 Type: user command
@@ -69,9 +69,45 @@ Fields
 
 * `.cmd_number` 
 * `.tick_count`
-* `.tick_count`
-* `.tick_count`
-* `.tick_count`
+* `.viewangles`
+* `.aimdirection`
+* `.forwardmove`
+* `.sidemove`
+* `.upmove`
+* `.buttons`
+* `.impulse`
+* `.weaponselect`
+* `.weaponsubtype`
+* `.random_seed`
+* `.mousedx`
+* `.mousedy`
+* `.predicted`
+
+# client_class
+Type: client class
+
+Fields
+
+* `.class_id` 
+* `name`
+
+# cbaseentity
+Type: entity class
+
+Functions
+
+* `:origin()`  returns vec3
+* `:velocity()` returns vec3
+* `:name()` returns string
+* `:index()` returns int
+* `:flags()` returns int
+* `:health()` returns int
+* `:movetype()` returns int
+* `:client_class()` returns client_class
+* `:team()` returns int
+* `:is_player()` returns bool
+
+
 
 
 
