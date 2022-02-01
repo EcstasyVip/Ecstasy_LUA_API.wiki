@@ -51,7 +51,7 @@ Functions
 
 # vec2
 Type: 2 point vector structure 
-* `.new{float x, float y}`
+* `.new(float x, float y)`
 
 Fields
 
