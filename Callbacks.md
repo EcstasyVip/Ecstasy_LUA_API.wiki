@@ -10,6 +10,8 @@ The callbacks are as follow:
 
 `frame_stage`
 
+`menu_items`
+
 How to use a callback in your lua script:
 
 `cheat.register_callback("createmove", functionName)`
