@@ -31,7 +31,7 @@ Setters
 
 # vec3
 Type: 3 point vector structure 
-* `.new{float x, float y, float z}`
+* `.new(float x, float y, float z)`
 
 Fields
 
