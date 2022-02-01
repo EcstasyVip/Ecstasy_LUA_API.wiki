@@ -62,18 +62,16 @@ Functions
 
 * `:length()`
 
-# vec2
-Type: 2 point vector structure 
-* `.new{float x, float y}`
+# usercmd
+Type: user command
 
 Fields
 
-* `.x` 
-* `.y`
-
-Functions
-
-* `:length()`
+* `.cmd_number` 
+* `.tick_count`
+* `.tick_count`
+* `.tick_count`
+* `.tick_count`
 
 
 
