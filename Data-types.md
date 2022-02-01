@@ -111,7 +111,6 @@ Functions
 
 Type: hitbox id enumeration
 
-
 Possibe Values:
 * `head`
 * `neck`
@@ -133,6 +132,15 @@ Possibe Values:
 * `right_lower_arm`
 * `left_lower_arm`
 
+# weapon_type
 
+Type: weapon_type enumeration
 
-
+Possibe Values:
+* `default`
+* `autosniper`
+* `scout`
+* `awp`
+* `rifle`
+* `pistol`
+* `heavy_pistol`
