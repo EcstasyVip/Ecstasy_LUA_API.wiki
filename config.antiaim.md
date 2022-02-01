@@ -1,4 +1,4 @@
-Useage example:
+Usage example:
 `config.antiaim.setAntiAimMaster(true)`
 
 `setAntiAimMaster(bool bState)`
