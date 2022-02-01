@@ -52,3 +52,48 @@ Usage example: `config.ragebot.setRagebotMaster(true)`
 
 Usage example: `config.ragebot.setRagebotWeaponMaster(true, 1)` enables ragebot config override for Autosnipers
 
+`getRagebotWeaponMaster(int weaponIdx)` returns bool
+
+`setRagebotWeaponHitchance(int hitchance, int weaponIdx)`
+
+`getRagebotWeaponHitchance(int weaponIdx)` returns int
+
+`setRagebotWeaponDTHitchance(int hitchance, int weaponIdx)`
+
+`getRagebotWeaponDTHitchance(int weaponIdx)` returns int
+
+`setRagebotWeaponMinDmg(int minDamage, int weaponIdx)`
+
+`getRagebotWeaponMinDmg(int weaponIdx)` returns int
+
+`setRagebotWeaponMinDmgOverride(int minDamage, int weaponIdx )`
+
+`getRagebotWeaponMinDmgOverride(int weaponIdx )`
+
+`setRagebotWeaponAutostopMode(int mode, int weaponIdx)` modes: 0 = off, 1 = normal, 2 = quickstop, 3 = predictive stop
+
+`getRagebotWeaponAutostopMode(int weaponIdx)` returns int
+
+`setRagebotWeaponHitboxEnabled(bool enable, int hitboxIdx, int weaponIdx)` hitboxes 0-11
+
+`getRagebotWeaponHitboxEnabled(int hitboxIdx, int weaponIdx)` returns bool
+
+`setRagebotWeaponStaticScale(bool scale, int weaponIdx)`
+
+`getRagebotWeaponStaticScale(int weaponIdx)` return bool
+
+`setRagebotWeaponBodyScale(int scale, int weaponIdx)`
+
+`getRagebotWeaponBodyScale(int weaponIdx)`
+
+`setRagebotWeaponHeadScale(int scale, int weaponIdx)`
+
+`getRagebotWeaponHeadScale(int weaponIdx)` returns int
+
+`setRagebotWeaponMaxMisses(int misses, int weaponIdx)`
+
+`setRagebotWeaponMaxMisses(int weaponIdx)` returns int
+
+`setRagebotWeaponPreferSafe(bool bState, int weaponIdx)`
+
+`getRagebotWeaponPreferSafe(int weaponIdx)` return bool
