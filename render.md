@@ -30,7 +30,7 @@
 
 `poly_filled(color col)`
 
-`world_to_screen(vec3 in)` returns vec2
+`world_to_screen(vec3 in)`  returns vec2
 
-Usage:
- `engine.get_screen_size()`
+Usage example:
+`render.line_gradient(10, 200, 500, 200, color.new(255,0,255,255), color.new(0,0,0,255), 4)`
