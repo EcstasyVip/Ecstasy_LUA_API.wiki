@@ -1,5 +1,7 @@
 Welcome to the Ecstasy_LUA_API wiki!
 
+# Interfaces:
+
 [[>]  Callbacks](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Callbacks)
 
 [[>] Globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
@@ -7,3 +9,5 @@ Welcome to the Ecstasy_LUA_API wiki!
 [[>] Engine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
 
 [[>] Render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
+
+[[>] Entity](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/entity)
