@@ -17,4 +17,4 @@ for proper implementation look at this example: https://github.com/EcstasyVip/Ec
  
 `input_text(string label, string text)` returns string
 
-`button(string label)` returns string
+`button(string label)` returns bool
