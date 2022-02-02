@@ -12,13 +12,13 @@ Script location: %appdata%/XTC/Scripts
 
 [[>] render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
 
+[[>] menu](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/menu)
+
 [[>] entity](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/entity)
 
 # [Callbacks](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Callbacks)
 
 # [Data types](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Data-types)
-
-# [Lua menu items](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Lua-Menu)
 
 # [Config](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Config-structure)
 
