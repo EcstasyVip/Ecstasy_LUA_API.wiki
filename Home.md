@@ -1,5 +1,7 @@
 Welcome to the Ecstasy.vip LUA API documentation!
 
+Script location: %appdata%/XTC/Scripts
+
 # Interfaces:
 
 [[>] cheat](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/cheat)
