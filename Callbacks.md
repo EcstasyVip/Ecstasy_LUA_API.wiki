@@ -2,9 +2,9 @@ The callbacks are as follow:
 
 `on_paint`
 
-`createmove`
+`createmove` (before prediction)
 
-`pred_createmove`
+`pred_createmove` (post prediction)
 
 `on_event`
 
