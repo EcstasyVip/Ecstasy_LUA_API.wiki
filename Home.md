@@ -6,13 +6,13 @@ Script location: %appdata%/XTC/Scripts
 
 [[>] cheat](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/cheat)
 
-[[>] Globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
+[[>] globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
 
-[[>] Engine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
+[[>] gngine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
 
-[[>] Render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
+[[>] render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
 
-[[>] Entity](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/entity)
+[[>] entity](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/entity)
 
 # [Callbacks](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Callbacks)
 
