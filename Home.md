@@ -8,7 +8,7 @@ Script location: %appdata%/XTC/Scripts
 
 [[>] globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
 
-[[>] gngine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
+[[>] engine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
 
 [[>] render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
 
