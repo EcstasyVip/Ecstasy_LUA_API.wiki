@@ -11,6 +11,44 @@ Possibe Values:
 * `FRAME_RENDER_START`
 * `FRAME_RENDER_END`
 
+# hitbox
+
+Type: hitbox id enumeration
+
+Possibe Values:
+* `head`
+* `neck`
+* `pelvis`
+* `stomach`
+* `lower_chest`
+* `chest`
+* `upper_chest`
+* `right_thigh`
+* `left_thigh`
+* `right_shin`
+* `left_shin`
+* `right_foot`
+* `left_foot`
+* `right_hand`
+* `left_hand`
+* `right_upper_arm`
+* `left_upper_arm`
+* `right_lower_arm`
+* `left_lower_arm`
+
+# weapon_type
+
+Type: weapon_type enumeration
+
+Possibe Values:
+* `default`
+* `autosniper`
+* `scout`
+* `awp`
+* `rifle`
+* `pistol`
+* `heavy_pistol`
+
 # color
 Type: color structure
 * `.new(int r, int g, int b, int a)`
@@ -89,7 +127,7 @@ Type: client class
 Fields
 
 * `.class_id` 
-* `name`
+* `.name`
 
 # cbaseentity
 Type: entity class
@@ -106,41 +144,3 @@ Functions
 * `:client_class()` returns client_class
 * `:team()` returns int
 * `:is_player()` returns bool
-
-# hitbox
-
-Type: hitbox id enumeration
-
-Possibe Values:
-* `head`
-* `neck`
-* `pelvis`
-* `stomach`
-* `lower_chest`
-* `chest`
-* `upper_chest`
-* `right_thigh`
-* `left_thigh`
-* `right_shin`
-* `left_shin`
-* `right_foot`
-* `left_foot`
-* `right_hand`
-* `left_hand`
-* `right_upper_arm`
-* `left_upper_arm`
-* `right_lower_arm`
-* `left_lower_arm`
-
-# weapon_type
-
-Type: weapon_type enumeration
-
-Possibe Values:
-* `default`
-* `autosniper`
-* `scout`
-* `awp`
-* `rifle`
-* `pistol`
-* `heavy_pistol`
