@@ -1,7 +1,7 @@
 # frame_stage
 Type: enumeration
 
-Possibe Values:
+Possible Values:
 * `FRAME_UNDEFINED`
 * `FRAME_START`
 * `FRAME_NET_UPDATE_START`
@@ -15,7 +15,7 @@ Possibe Values:
 
 Type: hitbox id enumeration
 
-Possibe Values:
+Possible Values:
 * `head`
 * `neck`
 * `pelvis`
