@@ -62,10 +62,10 @@ Getters
 
 Setters
 
-* `:setred()`
-* `:setgreen()`
-* `:setblue()`
-* `:setalpha()`
+* `:setred(int r)`
+* `:setgreen(int g)`
+* `:setblue(int b)`
+* `:setalpha(int a)`
 
 # vec3
 Type: 3 point vector structure 
