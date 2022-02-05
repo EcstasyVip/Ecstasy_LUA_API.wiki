@@ -1,5 +1,8 @@
 `create_font(string file_name, string size, string fontkey)`
 
+In the software there are 3 default fonts:
+`"mainfont", "cheatfont1", "cheatfont2" `
+
 `text(float x, float y, color color, int flags, string fontkey , string message)`
 
 `calc_text_size(string nigger, string fontkey)` returns a vec2
