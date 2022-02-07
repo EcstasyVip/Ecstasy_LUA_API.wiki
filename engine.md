@@ -18,7 +18,7 @@
 
 `get_player_info(int ent_num)` returns player_info datatype
 
-`get_player_for_userid(int userid)` returns int
+`get_player_by_userid(int userid)` returns int
 
 Usage:
  `engine.get_screen_size()`
