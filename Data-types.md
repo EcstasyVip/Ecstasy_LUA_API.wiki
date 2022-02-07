@@ -144,3 +144,20 @@ Functions
 * `:client_class()` returns client_class
 * `:team()` returns int
 * `:is_player()` returns bool
+* `:eye_angles()` returns vec3
+* `:mins()` returns vec3
+* `:maxs()` returns vec3
+
+
+# player_info
+Type: info about player
+
+Fields:
+* `.xuidLow` -> int
+* `.xuidHigh` -> int
+* `.name` -> string
+* `.userid` -> int
+* `.isteamid` -> int
+* `.friends_name` -> string
+* `.fakeplayer` -> bool
+* `.is_hltv` -> bool
