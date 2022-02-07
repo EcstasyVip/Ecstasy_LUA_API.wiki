@@ -16,5 +16,9 @@
 
 `is_hltv()` returns bool
 
+`get_player_info(int ent_num)` returns player_info datatype
+
+`get_player_for_userid(int userid)` returns int
+
 Usage:
  `engine.get_screen_size()`
