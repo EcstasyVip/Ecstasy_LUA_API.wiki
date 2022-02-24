@@ -161,3 +161,14 @@ Fields:
 * `.friends_name` -> string
 * `.fakeplayer` -> bool
 * `.is_hltv` -> bool
+
+
+# game_event
+Type: game event type
+
+Functions
+* `:get_name()`
+* `:get_int()`
+* `:get_float()`
+* `:get_bool()`
+* `:get_string()`
