@@ -6,7 +6,7 @@ The callbacks are as follow:
 
 `pred_createmove` (post prediction)
 
-`on_event`
+`on_event` (events: bullet_impact, weapon_fire, player_death, player_hurt)
 
 `frame_stage`
 
