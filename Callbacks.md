@@ -12,6 +12,8 @@ The callbacks are as follow:
 
 `menu_items`
 
+`on_event`
+
 How to use a callback in your lua script:
 
 `cheat.register_callback("createmove", functionName)`
