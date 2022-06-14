@@ -1,6 +1,6 @@
-Welcome to the Ecstasy.vip LUA API documentation!
+Welcome to the Reflect.codes LUA API documentation!
 
-Script location: %appdata%/XTC/Scripts
+Script location: %appdata%/Reflect/Scripts
 
 # Interfaces:
 
