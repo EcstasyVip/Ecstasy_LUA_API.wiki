@@ -6,7 +6,7 @@ In the software there are 3 default fonts:
 
 `text(float x, float y, color color, int flags, string fontkey , string message)`
 
-`calc_text_size(string nigger, string fontkey)` returns a vec2
+`calc_text_size(string text, string fontkey)` returns a vec2
 
 `line(float x1, float y1, float x2, float y2, color color, float thickness)`
 
