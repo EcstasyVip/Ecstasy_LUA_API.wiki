@@ -1,7 +1,5 @@
 Usage example: https://github.com/EcstasyVip/Ecstasy_LUA_API/blob/main/examples/render_example.lua
 
-`create_font(string file_path, int size, string fontkey)` This function has to be called once for every font outside of any callback.
-It registers a font with the desired file path and size. In functions that need a font you use the font key you specified when creating.
 
 In the software there are 3 default fonts:
 `"mainfont", "cheatfont1", "cheatfont2" `
