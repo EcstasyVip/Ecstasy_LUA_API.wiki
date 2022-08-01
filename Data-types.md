@@ -168,7 +168,7 @@ Type: game event type
 
 Functions
 * `:get_name()`
-* `:get_int()`
-* `:get_float()`
-* `:get_bool()`
-* `:get_string()`
+* `:get_int(const char* keyname = nullptr)`
+* `:get_float(const char* keyname = nullptr)`
+* `:get_bool(const char* keyname = nullptr)`
+* `:get_string(const char* keyname = nullptr)`
