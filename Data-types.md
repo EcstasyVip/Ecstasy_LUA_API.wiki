@@ -147,6 +147,7 @@ Functions
 * `:eye_angles()` returns vec3
 * `:mins()` returns vec3
 * `:maxs()` returns vec3
+* `:is_enemy(cbaseentity to)` returns bool
 
 
 # player_info
