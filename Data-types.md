@@ -148,7 +148,15 @@ Functions
 * `:mins()` returns vec3
 * `:maxs()` returns vec3
 * `:is_enemy(cbaseentity to)` returns bool
-
+* `:get_prop_int(string table, string prop)` returns int
+* `:get_prop_fl(string table, string prop)` returns float
+* `:get_prop_b(string table, string prop)` returns bool
+* `:get_prop_fl(string table, string prop)` returns float
+* `:get_prop_vec(string table, string prop)` returns vec3
+* `:set_prop_int(string table, string prop, int value)`
+* `:set_prop_fl(string table, string prop, float value)`
+* `:set_prop_b(string table, string prop, bool value)`
+* `:set_prop_vec(string table, string prop, vec3 value)`
 
 # player_info
 Type: info about player
