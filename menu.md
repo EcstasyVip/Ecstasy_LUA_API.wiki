@@ -22,8 +22,11 @@ for proper implementation look at this example: https://github.com/EcstasyVip/Ec
 ***
 KEYBINDS
 `register_keybind(string keybindname)` - registers your keybind in the system, call once outside of any callback
-**keybindname must be unique, otherwise it wont register** 
+
+**keybindname must be unique, otherwise it wont register**
+
 `render_keybind(string label, string keybindname)` - call in menu_items, draws the keybind menu item with your desired label
+
 `keybind_state(string keybindname)` returns bool - call wherever, gives you the current state of your desired keybind
 
 
